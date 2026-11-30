@@ -18,15 +18,15 @@
 
 <br/>
 
-<a href="https://share.google/5RnZTOXYMYaDCNLYA">
+<a href="https://share.google/8Cee6Ysc3QmtKfMKu">
   <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-0B2545?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=081A30" alt="Live Demo" height="45"/>
 </a>
 &nbsp;&nbsp;
-<a href="https://share.google/5RnZTOXYMYaDCNLYA">
+<a href="https://share.google/8Cee6Ysc3QmtKfMKu">
   <img src="https://img.shields.io/badge/📥_GET_SOURCE-13315C?style=for-the-badge&logo=github&logoColor=white&labelColor=0D2340" alt="Get Source" height="45"/>
 </a>
 &nbsp;&nbsp;
-<a href="https://share.google/5RnZTOXYMYaDCNLYA">
+<a href="https://share.google/8Cee6Ysc3QmtKfMKu">
   <img src="https://img.shields.io/badge/📚_DOCS-8DA9C4?style=for-the-badge&logo=readthedocs&logoColor=black&labelColor=6A87A2" alt="Docs" height="45"/>
 </a>
 
@@ -157,13 +157,13 @@ Found a bug? Want to add support for another currency or a new feature?
 
 <div align="center">
 
-<a href="https://share.google/5RnZTOXYMYaDCNLYA">
+<a href="https://share.google/8Cee6Ysc3QmtKfMKu">
   <img src="https://img.shields.io/badge/💬_Join_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="35"/>
 </a>
-<a href="https://share.google/5RnZTOXYMYaDCNLYA">
+<a href="https://share.google/8Cee6Ysc3QmtKfMKu">
   <img src="https://img.shields.io/badge/🐞_Report_Issue-0B2545?style=for-the-badge&logo=github&logoColor=white" height="35"/>
 </a>
-<a href="https://share.google/5RnZTOXYMYaDCNLYA">
+<a href="https://share.google/8Cee6Ysc3QmtKfMKu">
   <img src="https://img.shields.io/badge/⭐_Star_Repo-134074?style=for-the-badge&logo=github&logoColor=white" height="35"/>
 </a>
 
